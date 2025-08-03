@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Love Forever</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #f8cdda, #fbc2eb);
+      animation: gradientShift 15s ease infinite;
+      background-size: 400% 400%;
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(to right, #ff9a9e, #fad0c4);
+  border-bottom: 3px solid #ff4e95;
+  box-shadow: 0 4px 12px rgba(255, 105, 180, 0.3);
+}
+
+h1 {
+  font-size: 3.2rem;
+  color: #d63384;
+  text-shadow: 2px 2px 12px rgba(255, 192, 203, 0.7);
+  animation: pulse 2s infinite;
+}
+
+    h1 {
+      font-size: 3rem;
+      color: #ff4e95;
+      text-shadow: 2px 2px 8px #fff;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.03); }
+      100% { transform: scale(1); }
+    }
+
+    section {
+      padding: 2rem;
+      margin: 1rem auto;
+      width: 90%;
+      max-width: 900px;
+      background-color: rgba(255, 255, 255, 0.8);
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.8s ease;
+    }
+
+    section.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    h2 {
+      color: #ff4081;
+    }
+
+    .quote-section {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      text-align: center;
+      font-size: 1.2rem;
+    }
+
+    .gallery {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .gallery img {
+      width: 180px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-weight: bold;
+      color: #fff;
+      background-color: #ff4e95;
+    }
+
+    .love-note-section {
+      margin-top: 3rem;
+      text-align: center;
+    }
+
+    .love-note-section input, .love-note-section button {
+      padding: 0.5rem;
+      font-size: 1rem;
+      margin: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Love Forever 💖</h1>
+  </header>
+
+  <section class="quote-section">
+    <div class="quote">💘 "You are the source of my joy, the center of my world and the whole of my heart."</div>
+    <div class="quote">💑 "In all the world, there is no heart for me like yours. In all the world, there is no love for you like mine."</div>
+    <div class="quote">💞 "I love you not because of who you are, but because of who I am when I am with you."</div>
+  </section>
+
+  <section class="gallery">
+    <img src="data:image/jpeg;base64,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" alt="Holding Hands">
+    <img src="https://market99.com/cdn/shop/articles/best-way-to-propose-to-your-love-market-99_cb1aae91-8533-4833-bb22-7340dc203e07.jpg?v=1697004216" alt="Sunset Couple">
+    <img src="https://cdn6.aptoide.com/imgs/a/6/2/a62f23a32a9707cbd34715e44d7537ff_icon.png" alt="Silhouette Couple">
+    <img src="https://t3.ftcdn.net/jpg/10/52/33/96/360_F_1052339636_TqgVypxLrx1AJ1nY2790LFY8P9BNIRXP.jpg" alt="Love Walk">
+    <img src="https://wallpapers.com/images/hd/beautiful-love-1600-x-1000-wallpaper-2wtfr7zi86cfovd9.jpg" alt="Hands Together">
+    <img src="https://static.vecteezy.com/system/resources/thumbnails/038/126/758/small/ai-generated-a-loving-couple-holding-a-glittering-red-heart-close-surrounded-by-a-romantic-bokeh-light-effect-celebrating-valentine-s-day-free-photo.jpeg" alt="Hands Together">
+    <p style="text-align: center; width: 100%;">💬 Love is in every touch, every moment captured. These images remind us of the silent promises and the warmth of being close.</p>
+  </section>
+
+  <section>
+    <h2>Eyes of Love</h2>
+    <p>When we look through the eyes of love, we don’t see flaws, we see beauty. We don’t see distance, we see hope. Love teaches us to see not just with our eyes, but with our soul.</p>
+    <p>Real love begins when we stop judging and start understanding. The eyes of love are patient, kind, and forgiving. It's a way of seeing that brightens even the darkest days.</p>
+  </section>
+
+  <section>
+    <h2>Distance Doesn’t Matter</h2>
+    <p>Love defies all distances. Whether oceans apart or a city away, true love finds a way to grow stronger. Messages become precious, calls become lifelines, and memories become treasures.</p>
+    <p>Because when hearts are connected, distance is just a number — never a barrier. The bond strengthens, and each reunion becomes a beautiful celebration.</p>
+  </section>
+
+  <section>
+    <h2>Priority is Love</h2>
+    <p>Love flourishes when we make time for each other. Prioritizing love means valuing their presence, respecting their silence, and uplifting their dreams.</p>
+    <p>In a world where everything rushes, choosing to pause and cherish someone is what makes love eternal. Make love your home, and everything else will align.</p>
+  </section>
+
+  <section>
+    <h2>Memories Together</h2>
+    <p>The laughter we shared, the tears we wiped, the dreams we chased — all come together to create memories etched forever in the heart.</p>
+    <p>Moments may pass, but memories built on love stay immortal. They are the pages of our story, handwritten in smiles and sealed in kisses.</p>
+  </section>
+
+  <section>
+    <h2>Unspoken Words</h2>
+    <p>Love doesn't always need to be loud. It's in the small gestures, the quiet sacrifices, and the unspoken promises we make with our hearts.</p>
+    <p>Even when nothing is said, love is always understood. A look, a touch, a shared silence can echo louder than a thousand words.</p>
+  </section>
+
+  <section>
+    <h2>🌹 Heartfelt Poems of Love</h2>
+    <p>
+      I loved you yesterday, I love you still,<br>
+      I always have, and I always will.<br><br>
+      In your arms, I found my home,<br>
+      In your heart, I found my poem.<br><br>
+      No need for stars to light the skies,<br>
+      Your love alone makes my world rise.<br><br>
+      Every heartbeat sings your name,<br>
+      In love’s fire, we both became flame.<br><br>
+      Through storms and calm, near or far,<br>
+      My love for you is who we are.
+    </p>
+  </section>
+
+  <section class="love-note-section">
+    <h2>💌 Send a Love Note</h2>
+    <input type="text" id="noteInput" placeholder="Write your message..." />
+    <button onclick="sendNote()">Send 💖</button>
+    <p id="noteDisplay"></p>
+  </section>
+
+  <footer>Made with ❤️, for hearts that believe in forever 💫</footer>
+
+  <script>
+    // Scroll Animations
+    const sections = document.querySelectorAll("section");
+    window.addEventListener("scroll", () => {
+      const trigger = window.innerHeight / 1.2;
+      sections.forEach(section => {
+        const top = section.getBoundingClientRect().top;
+        if (top < trigger) {
+          section.classList.add("show");
+        }
+      });
+    });
+
+    // Love Note
+    function sendNote() {
+      const input = document.getElementById("noteInput");
+      const display = document.getElementById("noteDisplay");
+      if (input.value.trim() !== "") {
+        display.innerHTML = `❤️ "${input.value}" ❤️`;
+        input.value = "";
+      } else {
+        display.innerText = "Please write something sweet first!";
+      }
+    }
+  </script>
+</body>
+</html>
